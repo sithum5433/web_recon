@@ -26,7 +26,7 @@ A lightweight Python 3 CLI wrapper that automates initial web reconnaissance by 
 ## Installation
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/sithum5433/web_recon.git
+cd 
 chmod +x recon.py check_tools.sh
 ./check_tools.sh
